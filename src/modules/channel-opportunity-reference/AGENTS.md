@@ -14,7 +14,3 @@ together without adding sports-specific logic to core.
   capable model or parser; the committed reference fixture stays deterministic.
 - Provider actions are dry-run fake adapters in tests. Do not send real channel
   replies, reactions, bookings, or website mutations here.
-- Slack, Gmail, Discord, or other community sources follow the same route:
-  normalize to `inbound.signal.received`, route by source, batch by channel or
-  source, screen the batch, check availability, ask the owner, then dispatch a
-  module-owned confirmed action adapter.

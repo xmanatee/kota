@@ -1,8 +1,5 @@
 # GitHub Mention Intake Workflow
 
-This workflow turns trusted GitHub implementation mentions into repo-local task
-intake and stages one bounded GitHub reference reply.
-
 - Consume only the shared inbound-signals routing payload and its nested
   `signal` action form. Raw `inbound.signal.received` and the legacy daemon-wide
   GitHub mention event are not intake triggers because they can duplicate

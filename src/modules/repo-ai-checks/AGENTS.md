@@ -1,7 +1,5 @@
 # Repo AI Checks Module
 
-This module owns the repo-local AI check-file import boundary.
-
 - Treat `.continue/checks/*.md` and `.agents/checks/*.md` as external file
   formats that are normalized into typed KOTA check definitions.
 - Keep parsing, precedence, provenance, and diagnostics here instead of
