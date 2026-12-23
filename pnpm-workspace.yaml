@@ -1,6 +1,6 @@
 # Repo-level dependency install policy. Keep every exception tied to the
 # committed lockfile and explain the reason before widening this surface.
-minimumReleaseAge: 1440
+minimumReleaseAge: 10080
 blockExoticSubdeps: true
 trustPolicy: no-downgrade
 dangerouslyAllowAllBuilds: false
