@@ -4,7 +4,6 @@ KOTA uses repo-local docs, project data files, and directory-level `AGENTS.md` f
 explain structure, standards, current priorities, and how work moves through
 the repo.
 
-- Before broad work, read parent `AGENTS.md` files up to the mono root; nearest scoped instructions apply last.
 - Before broad KOTA changes, read `docs/STANDARDS.md` and `docs/ARCHITECTURE.md`.
   Standards owns the engineering and verification conventions; scoped guidance
   specializes ownership and roles.
